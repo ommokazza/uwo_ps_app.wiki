@@ -1,3 +1,5 @@
+# *Please suggest a good application name. Current name is temporary*
+
 # Install
 ### Download and just unzip it.
 ### Release Page : https://github.com/ommokazza/uwo_ps_app/releases
